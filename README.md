@@ -1,7 +1,11 @@
 # Hi there 👋
 
-## My activity
+<details>
+<summary>My activity</summary>
+
 ![](./profile-3d-contrib/profile-gitblock.svg)
+
+</details>
 
 <!--
 **hjy271828/hjy271828** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
